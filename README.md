@@ -2,9 +2,6 @@
 
 # Dijital Arkeoloji ve Steganografi Mahzeni: Geleceğin Arşivi ve Gizli İletişimin Epistemolojisi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > **"Karanlıkta kalan veri, sadece kaybolmuş bir tarih değil; aynı zamanda kaybedilmiş bir gelecek ve sessizliğe gömülmüş bir hakikattir."**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
